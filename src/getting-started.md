@@ -33,11 +33,11 @@ Only the first company linked to your user account is used. As such, only shops 
 
 To create a workflow, follow the instructions in the [user documentation](https://docs.shopware.com/en/shopware-6-en/shopware-services/shopware-nexus).
 
-## Known limitations
+## Tips for reliable workflows
 
-| Limitation             | Workaround                  |
-| ---------------------- | --------------------------- |
-| No test mode           | Use staging shops           |
-| Limited error details  | Open the failed run in the execution view and inspect each node's payload |
-| No undo / redo         | Save frequently             |
-| At-least-once delivery | Design idempotent workflows |
+| Situation                     | Recommendation                                                                  |
+| ----------------------------- | ------------------------------------------------------------------------------- |
+| Trying out a new workflow     | Connect a staging shop and test against it before going live                    |
+| Investigating a failed run    | Open the run in the execution view and inspect each node's payload              |
+| Going back to an earlier state | Save often, and restore a published version from the **Versions** panel        |
+| Events delivered more than once | Design workflows so that running them twice has the same result (idempotent) |
