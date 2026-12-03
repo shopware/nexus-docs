@@ -61,9 +61,7 @@ Workflows move through these states from creation to active execution.
 - Node timeline showing each node's step, label, status, and runtime
 - Per-node payload inspection as formatted JSON
 
-## Current Monitoring Limitations
-
-- Manual refresh required
+Refresh the page to see the latest runs.
 
 ## Versioning
 
@@ -81,7 +79,7 @@ A workflow combines trigger, action, transform, condition, control and output no
 
 ## Expression syntax
 
-Expressions use <code v-pre><code v-pre>{{ }}</code></code> syntax in node fields that support them. Type `@` in such a field to pick a field from the trigger or the previous node.
+Expressions use <code v-pre>{{ }}</code> syntax in node fields that support them. Type `@` in such a field to pick a field from the trigger or the previous node.
 
 An expression is looked up in one combined set of data:
 
@@ -89,7 +87,7 @@ An expression is looked up in one combined set of data:
 - a few values some nodes pass along on purpose, such as `shopUrl`
 - the output of the node directly before the current one
 
-When names clash, the previous node wins. The `data.` prefix is optional, so <code v-pre><code v-pre>{{data.orderNumber}}</code></code> and <code v-pre><code v-pre>{{orderNumber}}</code></code> are the same lookup. Array items are addressed by position. The output of a node that is not directly before the current node cannot be referenced, so place the node whose output you need directly before the node that uses it, or copy the values forward with a **Field Mapping** node.
+When names clash, the previous node wins. The `data.` prefix is optional, so <code v-pre>{{data.orderNumber}}</code> and <code v-pre>{{orderNumber}}</code> are the same lookup. Array items are addressed by position. The output of a node that is not directly before the current node cannot be referenced, so place the node whose output you need directly before the node that uses it, or copy the values forward with a **Field Mapping** node.
 
 ### Examples
 
@@ -102,7 +100,7 @@ When names clash, the previous node wins. The `data.` prefix is optional, so <co
 
 ### Built-in values
 
-<code v-pre><code v-pre>{{$now}}</code></code> inserts the time the step ran, always in UTC. Add a format for file names and timestamps: `:date`, `:time`, `:datetime`, `:iso` or `:unix`, for example <code v-pre>stock-{{$now:date}}.csv</code>.
+<code v-pre>{{$now}}</code> inserts the time the step ran, always in UTC. Add a format for file names and timestamps: `:date`, `:time`, `:datetime`, `:iso` or `:unix`, for example <code v-pre>stock-{{$now:date}}.csv</code>.
 
 ### Common usage
 

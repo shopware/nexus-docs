@@ -24,34 +24,28 @@ It empowers merchants to orchestrate systems visually using low-code simplicity,
 - Provides real-time execution monitoring
 - Manages team access with role-based permissions
 
-## Available features
+## What you can build
 
-| Feature                      | Description                                                    |
-| ---------------------------- | -------------------------------------------------------------- |
-| Visual Workflow Builder      | Drag-and-drop interface                                        |
-| Shopware Event Triggers      | React to entity events                                         |
-| Schedule Triggers            | Cron-based execution                                           |
-| Business Central Integration | CRUD for 3 entities `items`, `customers`, `salesOrders`        |
-| Shopware API Actions         | Call any endpoint in your store                                |
-| API requests                 | Call any external endpoint                                     |
-| Slack Notifications          | Send Slack messages                                            |
-| Conditional Logic            | If/else and switch branching                                   |
-| S3 Storage                   | Store data on S3                                               |
-| Data Transformation          | Map and filter data                                            |
-| Expression Placeholders      | Placeholders to insert event data into templates               |
-| Execution Monitoring         | Track runs & metrics, including per-node timeline and payloads |
-| Delay Node                   | Add timed delays between steps                                 |
-| Workflow Versioning          | Published version history with compare and restore             |
-| User Management & Roles      | Admin, Builder, and Viewer roles per company                   |
+| Area                | What it covers                                                                                                                    |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Triggers            | Start workflows from Shopware events, on a schedule, or from ERPNext document events                                              |
+| Business systems    | Read and write ERP, CRM and PIM data, for example Microsoft Dynamics Business Central, Odoo, ERPNext, HubSpot and Akeneo           |
+| Email and marketing | Send transactional email and sync contacts with tools such as Klaviyo, Mailchimp, Brevo, SendGrid and Postmark                    |
+| Notifications       | Post to Slack, Discord, Telegram and other messaging services                                                                     |
+| Any API             | Call any endpoint in your Shopware store, or any external REST API                                                                |
+| Files and storage   | Write files to S3, SFTP, Google Drive, OneDrive, Dropbox, Google Sheets and more                                                  |
+| Logic and data      | If/else and switch branching, timed delays and field mapping, with expressions that insert event data into any field               |
+| Monitoring          | Execution history with a per-node timeline and payloads                                                                           |
+| Versioning          | Published version history with compare and restore                                                                                |
+| Team access         | Admin, Builder and Viewer roles per company                                                                                       |
 
-## Current limitations
+The [node reference](./nodes/index.md) documents every node, with its parameters, credentials, output and worked examples.
 
-The following capabilities are **not currently available**:
+## Hosting and support
 
-- SLA guarantees  
-- 24/7 support  
-- Multi-region deployment (EU only)  
-- Workflow marketplace  
+Nexus is a fully managed cloud service operated by Shopware. There is nothing to install, host or update, and new nodes and features reach every workflow automatically.
 
-Nexus is a managed cloud service. On-premise and self-hosted deployment are not being considered at this time.
-
+- **Hosting:** Nexus runs in Shopware's EU region.
+- **Support:** through Shopware's standard support channels and the [Nexus club](https://hub.shopware.com/clubs/nexus), where you can talk directly with the Nexus team.
+- **Service levels:** Nexus is covered by Shopware's standard service terms. Contractual SLAs aren't offered yet.
+- **Deployment:** Nexus is available as a managed cloud service only.
